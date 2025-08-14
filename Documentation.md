@@ -68,7 +68,13 @@ Most of the fields here are self-explanatory. This entry was created using our [
 - `related entries`: ids of other library items which are related.
 
 
+## Adding an Entry
+
+
 ## ArXiv Api Fetching
+
+When adding an entry, one has the option to bypass needing to fill in most of the required data, provided the text they need is on the arXiv. 
+
 
 ## Key Items
 
