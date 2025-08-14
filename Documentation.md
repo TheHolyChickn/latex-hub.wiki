@@ -43,28 +43,6 @@ A library entry encodes the information from a book, paper, article, report, or 
                     "number": "2.4.6",
                     "page": 43,
                     "id": "key_1755157282991"
-                },
-                {
-                    "type": "theorem",
-                    "title": "Cobordism Hypothesis for (X, ζ)-Manifolds",
-                    "tags": [
-                        "tqfts",
-                        "cobordism-hypothesis"
-                    ],
-                    "number": "2.4.18",
-                    "page": 46,
-                    "id": "key_1755158959005"
-                },
-                {
-                    "type": "theorem",
-                    "title": "Cobordism Hypothesis for G-Manifolds",
-                    "tags": [
-                        "tqfts",
-                        "cobordism-hypothesis"
-                    ],
-                    "number": "2.4.26",
-                    "page": 47,
-                    "id": "key_1755158992086"
                 }
             ],
             "bibtex_key": null,
@@ -74,6 +52,24 @@ A library entry encodes the information from a book, paper, article, report, or 
             ]
         },
 ```
-Most of the fields here are self-explanatory. This entry was created using our [arXiv api fetcching](#ArXiv Api Fetching) procedure, as opposed to fully manually inputting each field.
+Most of the fields here are self-explanatory. This entry was created using our [arXiv api fetching](#arxiv-api-fetching) procedure, as opposed to fully manually inputting each field. This means that some fields are formatted differently than they would be if we had manually inputted the data, which we will detail here. We also detail the fields that we believe are *not* self-explanatory.
+- `id`: Fetching from the arXiv uses the arXiv identifier, whereas manual input generates a different id of the form "manual:model-categories-1755148127370`, where the numbers at the end are a randomly generated string to ensure ids are unique.
+- `entry_type`: can be `article`, `book`, `paper`, `lecture-notes`, or `other`.
+- `source`: `arxiv` if implemented using arXiv fetching, otherwise `manual`.
+- `publication_info`: information on where the article was published. Used for generating the BibTeX citation.
+- `tags`: used in [searching](#searching) to filter articles.
+- `status`: can be set to `to-read`, `reading`, or `finished`.
+- `bibtex`: automatically generated using available data.
+- `web_link`: automatically set to arXiv link if fetched from arXiv.
+- `arxiv_id`: automatically input by fetching from the arXiv. Can be added manually for manual entries.
+- `local_path`: path to pdf file on disk. There is an option to automatically download the file from arXiv if fetching data from arXiv, which automatically sets this parameter as described in [the section on arXiv fetching](#arxiv-api-fetching).
+- `key_items`: a list of [key items](#key-items). The data associated to each key item is described in [the section on key items](#key-items).
+- `bibtex_key`: the citation key that you call with `\cite`. If left blank, defaults to first author's last name + year.
+- `related entries`: ids of other library items which are related.
+
 
 ## ArXiv Api Fetching
+
+## Key Items
+
+## Searching
