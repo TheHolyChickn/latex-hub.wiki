@@ -52,7 +52,7 @@ A library entry encodes the information from a book, paper, article, report, or 
             ]
         },
 ```
-Most of the fields here are self-explanatory. This entry was created using our [arXiv api fetching](#arxiv-api-fetching) procedure, as opposed to fully manually inputting each field. This means that some fields are formatted differently than they would be if we had manually inputted the data, which we will detail here. We also detail the fields that we believe are *not* self-explanatory.
+Most of the fields here are self-explanatory. This entry was created using our [arXiv api fetching](#arxiv-api-fetching) procedure, as opposed to fully manually inputting each field. This means that some fields are formatted differently than they would be if we had manually inputted the data, which we detail below. We also detail the fields that we believe are *not* self-explanatory.
 - `id`: Fetching from the arXiv uses the arXiv identifier, whereas manual input generates a different id of the form "manual:model-categories-1755148127370`, where the numbers at the end are a randomly generated string to ensure ids are unique.
 - `entry_type`: can be `article`, `book`, `paper`, `lecture-notes`, or `other`.
 - `source`: `arxiv` if implemented using arXiv fetching, otherwise `manual`.
@@ -79,3 +79,7 @@ When adding an entry, one has the option to bypass needing to fill in most of th
 ## Key Items
 
 ## Searching
+
+## ArXiv Plugin
+
+In Gilles Castel's [fourth blog post](https://castel.dev/post/research-workflow), he shows a browser plugin he coded, which integrates the arXiv with his library system by adding a button to the arXiv which downloads the paper he is looking at, and opens it in his pdf viewer. This is obviously a great idea, so we coded a Firefox extension which accomplishes the same.
