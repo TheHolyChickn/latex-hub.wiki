@@ -13,9 +13,9 @@ idk how thisll work yet LOL
 5. pdf
 6. dir
 7. library
-  a. new
-  b. open
-  c. cite
+  - new
+  - open
+  - cite
 
 # Modification
 
