@@ -6,16 +6,16 @@ idk how thisll work yet LOL
 
 # Commands
 
-1. courses
-2. lectures
-3. homework
-4. view
-5. pdf
-6. dir
-7. library
-  1. new
-  2. open
-  3. cite
+- courses
+- lectures
+- homework
+- view
+- pdf
+- dir
+- library
+  - new
+  - open
+  - cite
 
 # Modification
 
