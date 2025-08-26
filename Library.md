@@ -1,8 +1,6 @@
-# Library
-
 The Library is similar to a citation manager, but has the benefit of being fully integrated into LaTeX Hub. It stores "library entries", which can be anything from articles on arXiv to physical books. In this section of the documentation, we detail the various things one can do with the Library.
 
-## Library Entries
+# Library Entries
 
 A library entry encodes the information from a book, paper, article, report, or other form of text-based media. Library entries are saved at `$CONFIG_DIR/library.json`. A typical library entry will look as follows:
 ```json
@@ -68,18 +66,18 @@ Most of the fields here are self-explanatory. This entry was created using our [
 - `related entries`: ids of other library items which are related.
 
 
-## Adding an Entry
+# Adding an Entry
 
 
-## ArXiv Api Fetching
+# ArXiv Api Fetching
 
 When adding an entry, one has the option to bypass needing to fill in most of the required data, provided the text they need is on the arXiv. 
 
 
-## Key Items
+# Key Items
 
-## Searching
+# Searching
 
-## ArXiv Plugin
+# ArXiv Plugin
 
 In Gilles Castel's [fourth blog post](https://castel.dev/post/research-workflow), he shows a browser plugin he coded, which integrates the arXiv with his library system by adding a button to the arXiv which downloads the paper he is looking at, and opens it in his pdf viewer. This is obviously a great idea, so we coded a Firefox extension which accomplishes the same.
